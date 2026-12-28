@@ -1,0 +1,3 @@
+interface:
+  display_name: "航班价格查询"
+  short_description: "用 OpenCode Browse 查询实时机票、比价或设置降价提醒"
